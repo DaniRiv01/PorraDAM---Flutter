@@ -1,0 +1,35 @@
+name: porra_dam_flutter
+description: "Proyecto Porra DAM en Flutter (2DAM)"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  
+  # State Management
+  provider: ^6.1.2
+  
+  # Navegación y Rutas
+  go_router: ^14.2.0
+  
+  # Almacenamiento local (Preferencias / DataStore)
+  shared_preferences: ^2.3.2
+
+  # Para internacionalización y temas (Google Fonts)
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
