@@ -1,0 +1,12 @@
+[
+  {"id": 1, "jornada": 1, "local": "Atlético de Madrid", "visitante": "Real Madrid", "golesLocal": 2, "golesVisitante": 1},
+  {"id": 2, "jornada": 1, "local": "FC Barcelona", "visitante": "Villarreal CF", "golesLocal": 3, "golesVisitante": 0},
+  {"id": 3, "jornada": 1, "local": "Sevilla FC", "visitante": "Real Sociedad", "golesLocal": 1, "golesVisitante": 1},
+  {"id": 4, "jornada": 1, "local": "Betis", "visitante": "Valencia CF", "golesLocal": 2, "golesVisitante": 1},
+  {"id": 5, "jornada": 1, "local": "Athletic Club", "visitante": "Celta de Vigo", "golesLocal": 1, "golesVisitante": 0},
+  {"id": 6, "jornada": 2, "local": "Real Madrid", "visitante": "FC Barcelona", "golesLocal": null, "golesVisitante": null},
+  {"id": 7, "jornada": 2, "local": "Villarreal CF", "visitante": "Sevilla FC", "golesLocal": null, "golesVisitante": null},
+  {"id": 8, "jornada": 2, "local": "Real Sociedad", "visitante": "Betis", "golesLocal": null, "golesVisitante": null},
+  {"id": 9, "jornada": 2, "local": "Valencia CF", "visitante": "Athletic Club", "golesLocal": null, "golesVisitante": null},
+  {"id": 10, "jornada": 2, "local": "Celta de Vigo", "visitante": "Atlético de Madrid", "golesLocal": null, "golesVisitante": null}
+]
